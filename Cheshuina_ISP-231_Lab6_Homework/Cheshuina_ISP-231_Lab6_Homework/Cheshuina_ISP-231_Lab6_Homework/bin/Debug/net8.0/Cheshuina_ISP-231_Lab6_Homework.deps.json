@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Cheshuina_ISP-231_Lab6_Homework/1.0.0": {
+        "runtime": {
+          "Cheshuina_ISP-231_Lab6_Homework.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Cheshuina_ISP-231_Lab6_Homework/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

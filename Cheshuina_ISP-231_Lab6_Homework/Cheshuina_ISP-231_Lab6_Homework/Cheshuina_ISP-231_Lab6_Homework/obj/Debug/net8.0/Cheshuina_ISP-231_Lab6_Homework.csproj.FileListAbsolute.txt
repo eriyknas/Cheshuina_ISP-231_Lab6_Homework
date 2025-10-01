@@ -1,0 +1,14 @@
+C:\Users\user\source\repos\Cheshuina_ISP-231_Lab6_Homework\Cheshuina_ISP-231_Lab6_Homework\bin\Debug\net8.0\Cheshuina_ISP-231_Lab6_Homework.exe
+C:\Users\user\source\repos\Cheshuina_ISP-231_Lab6_Homework\Cheshuina_ISP-231_Lab6_Homework\bin\Debug\net8.0\Cheshuina_ISP-231_Lab6_Homework.deps.json
+C:\Users\user\source\repos\Cheshuina_ISP-231_Lab6_Homework\Cheshuina_ISP-231_Lab6_Homework\bin\Debug\net8.0\Cheshuina_ISP-231_Lab6_Homework.runtimeconfig.json
+C:\Users\user\source\repos\Cheshuina_ISP-231_Lab6_Homework\Cheshuina_ISP-231_Lab6_Homework\bin\Debug\net8.0\Cheshuina_ISP-231_Lab6_Homework.dll
+C:\Users\user\source\repos\Cheshuina_ISP-231_Lab6_Homework\Cheshuina_ISP-231_Lab6_Homework\bin\Debug\net8.0\Cheshuina_ISP-231_Lab6_Homework.pdb
+C:\Users\user\source\repos\Cheshuina_ISP-231_Lab6_Homework\Cheshuina_ISP-231_Lab6_Homework\obj\Debug\net8.0\Cheshuina_ISP-231_Lab6_Homework.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\source\repos\Cheshuina_ISP-231_Lab6_Homework\Cheshuina_ISP-231_Lab6_Homework\obj\Debug\net8.0\Cheshuina_ISP-231_Lab6_Homework.AssemblyInfoInputs.cache
+C:\Users\user\source\repos\Cheshuina_ISP-231_Lab6_Homework\Cheshuina_ISP-231_Lab6_Homework\obj\Debug\net8.0\Cheshuina_ISP-231_Lab6_Homework.AssemblyInfo.cs
+C:\Users\user\source\repos\Cheshuina_ISP-231_Lab6_Homework\Cheshuina_ISP-231_Lab6_Homework\obj\Debug\net8.0\Cheshuina_ISP-231_Lab6_Homework.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\Cheshuina_ISP-231_Lab6_Homework\Cheshuina_ISP-231_Lab6_Homework\obj\Debug\net8.0\Cheshuina_ISP-231_Lab6_Homework.dll
+C:\Users\user\source\repos\Cheshuina_ISP-231_Lab6_Homework\Cheshuina_ISP-231_Lab6_Homework\obj\Debug\net8.0\refint\Cheshuina_ISP-231_Lab6_Homework.dll
+C:\Users\user\source\repos\Cheshuina_ISP-231_Lab6_Homework\Cheshuina_ISP-231_Lab6_Homework\obj\Debug\net8.0\Cheshuina_ISP-231_Lab6_Homework.pdb
+C:\Users\user\source\repos\Cheshuina_ISP-231_Lab6_Homework\Cheshuina_ISP-231_Lab6_Homework\obj\Debug\net8.0\Cheshuina_ISP-231_Lab6_Homework.genruntimeconfig.cache
+C:\Users\user\source\repos\Cheshuina_ISP-231_Lab6_Homework\Cheshuina_ISP-231_Lab6_Homework\obj\Debug\net8.0\ref\Cheshuina_ISP-231_Lab6_Homework.dll
